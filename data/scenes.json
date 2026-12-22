@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Agent 新场景动态追踪库",
     "subtitle": "Agent 自动追踪技术社区与社交媒体的 AI 新玩法",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-22",
     "version": "2.0"
   },
   "categories": [
@@ -354,6 +354,452 @@
       "heat": 74
     },
     {
+      "name": "Muse Network 安全智能体通信",
+      "desc": "为多智能体协作提供加密通信与身份验证，解决 Agent 间安全交互问题。",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Muse Network",
+      "source": "Hacker News (AI agent)",
+      "url": "https://muse.ai/blog/how-we-built-muse-network",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sff1520b553",
+      "heat": 74
+    },
+    {
+      "name": "AgentPad：Mac 免费 AI 编程工作室",
+      "desc": "面向 Mac 的免费 AI 编程工具，可辅助写代码、调试与开发，降低本地 AI 编码门槛。",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "AgentPad",
+      "source": "Hacker News (AI agent)",
+      "url": "https://loopware.com/agentpad/",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sd4a036077d",
+      "heat": 74
+    },
+    {
+      "name": "Cline：VS Code 开源 AI 编程代理",
+      "desc": "在 VS Code 中安装 Cline 插件，用 AI 代理自动读写代码、执行命令，辅助开发与调试。",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "Cline,VS Code",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/cline/cline",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s0c7146cf3b",
+      "heat": 74
+    },
+    {
+      "name": "AI编程代理MCP对战RPG",
+      "desc": "通过MCP让多个AI编程代理互相战斗，以游戏形式展示代理协作与对抗能力。",
+      "category": "生活娱乐",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "MCP,AI coding agents",
+      "source": "Hacker News (AI agent)",
+      "url": "https://ai-arena.dev",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sd235bd7ab7",
+      "heat": 74
+    },
+    {
+      "name": "AI代理在Blender中建模并校验精度",
+      "desc": "AI代理在Blender中自动构建3D零件，精度校验至0.02mm，可用于快速建模与制造验证。",
+      "category": "内容创作",
+      "roles": [
+        "设计师",
+        "开发者"
+      ],
+      "tools": "Davinci3D,Blender",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/lordamdal/davinci3d",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "scd80af03db",
+      "heat": 74
+    },
+    {
+      "name": "用 CLI 让 AI 代理操控 Minecraft 自测",
+      "desc": "通过注入模组运行真实 Minecraft 客户端，用命令行控制游戏，让 AI 代理自行测试小游戏与预览建筑",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "学生/研究"
+      ],
+      "tools": "agent-minecraft, Minecraft Java Edition",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/n1ckoates/agent-minecraft",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s37137f9197",
+      "heat": 74
+    },
+    {
+      "name": "Browser4Agent：给AI代理用的浏览器用户脚本",
+      "desc": "通过用户脚本让AI代理在真实浏览器中操作网页，解决自动化任务需登录态和真实环境的问题",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Browser4Agent",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/mantou132/browser4agent",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sdc89ceb055",
+      "heat": 74
+    },
+    {
+      "name": "Moonshi：去AI味的日常写作模型",
+      "desc": "输入真实细节或草稿，生成自然可读的博客、邮件、回复等文本，支持App和OpenAI兼容API。",
+      "category": "内容创作",
+      "roles": [
+        "运营/营销",
+        "通用",
+        "开发者"
+      ],
+      "tools": "Moonshi",
+      "source": "Hacker News (AI agent)",
+      "url": "https://moonshi.ink/",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s6b373a9e27",
+      "heat": 74
+    },
+    {
+      "name": "Agent View：模拟AI爬虫视角看主页",
+      "desc": "输入网址即可查看AI爬虫抓取到的页面内容，排查网站对AI的可读性问题。",
+      "category": "营销增长",
+      "roles": [
+        "运营/营销",
+        "开发者",
+        "创业者"
+      ],
+      "tools": "Agent View",
+      "source": "Hacker News (AI agent)",
+      "url": "https://socialbrilliance.ai/agent-view",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sc8548a4fc0",
+      "heat": 74
+    },
+    {
+      "name": "Gemini 主动式智能体",
+      "desc": "Google 推出可主动执行任务的 Gemini 智能体，帮助用户自动完成多步骤操作。",
+      "category": "自动化工作流",
+      "roles": [
+        "通用"
+      ],
+      "tools": "Gemini",
+      "source": "Hacker News (AI agent)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sf5ec5a05c0",
+      "heat": 74
+    },
+    {
+      "name": "Poros：给AI Agent用的开源职位搜索MCP",
+      "desc": "开源职位搜索引擎兼MCP服务器，聚合多源职位去重排序，可经CLI或MCP接入Agent，无需数据库和LLM密钥。",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Poros, MCP",
+      "source": "Hacker News (AI agent)",
+      "url": "https://poros-mcp.vercel.app/",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s39f8538ead",
+      "heat": 74
+    },
+    {
+      "name": "Debug Detective 生产故障排查练习",
+      "desc": "通过模拟生产事故案例练习读日志、追踪、指标并向 AI 提问取证，培养排查直觉",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "学生/研究"
+      ],
+      "tools": "Debug Detective",
+      "source": "Hacker News (AI agent)",
+      "url": "https://app.tbx.ai/debug-detective",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s3736ba99af",
+      "heat": 74
+    },
+    {
+      "name": "Rust 防火墙拦截 AI Agent 越权操作",
+      "desc": "用 5.83MB 的 Rust 防火墙在 2.87ms 内拦截 AI Agent 的越权或危险操作，保障自动化执行安全。",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Rust firewall",
+      "source": "Hacker News (AI agent)",
+      "url": "https://sovereignops.ca/safety-benchmark",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "scac5d50f79",
+      "heat": 74
+    },
+    {
+      "name": "Raycast Agents 统一运行 Claude Code 与 Codex",
+      "desc": "在 Mac 端 Raycast 中同时调用 Claude Code 和 Codex 两个编程智能体，统一入口提升开发效率",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "Raycast, Claude Code, Codex",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/raycast",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s8a6f113d35",
+      "heat": 74
+    },
+    {
+      "name": "AgentWeb：让AI代理操作登录态网页",
+      "desc": "为AI代理提供跨已登录网页的操作层，可自动执行网页任务，解决代理无法访问需登录网站的问题",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "AgentWeb",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "saa3149baec",
+      "heat": 74
+    },
+    {
+      "name": "Tembo Bots 招聘 AI 队友承担整岗",
+      "desc": "可雇佣 AI 队友独立负责 QA、值班等完整岗位工作，替代或分担团队日常任务。",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理",
+        "通用"
+      ],
+      "tools": "Tembo Bots",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sfa9775b407",
+      "heat": 74
+    },
+    {
+      "name": "OpenWaka 开源 AI 员工",
+      "desc": "开源 AI 员工，可为整个团队自动处理日常任务，提升协作效率。",
+      "category": "自动化工作流",
+      "roles": [
+        "通用",
+        "运营/营销",
+        "开发者"
+      ],
+      "tools": "OpenWaka",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s8b69d942af",
+      "heat": 74
+    },
+    {
+      "name": "在代码仓库中直接做设计",
+      "desc": "Elyx 让设计师在代码仓库里手动或借助任意 AI 智能体完成设计，打通设计与开发流程。",
+      "category": "内容创作",
+      "roles": [
+        "设计师",
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Elyx",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sc3498b0ded",
+      "heat": 74
+    },
+    {
+      "name": "Lake Browser 本地隐私 AI 浏览器",
+      "desc": "iPhone 浏览器，数据与 AI 处理均在设备本地完成，保护隐私",
+      "category": "生活娱乐",
+      "roles": [
+        "通用"
+      ],
+      "tools": "Lake Browser",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sb75fdd550e",
+      "heat": 74
+    },
+    {
+      "name": "Pitch MCP 自动生成品牌演示文稿",
+      "desc": "从现有工具拉取上下文，自动生成符合品牌风格的演示文稿，省去手动排版与素材整理。",
+      "category": "办公效率",
+      "roles": [
+        "运营/营销",
+        "产品经理",
+        "通用"
+      ],
+      "tools": "Pitch MCP",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/pitch",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s339a5d8941",
+      "heat": 74
+    },
+    {
+      "name": "多智能体写代码前用 Foremerge 防冲突",
+      "desc": "在 AI 智能体写代码前先做类似 Git 的冲突预防，避免多智能体并行修改产生冲突",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Foremerge",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/foremerge",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s06f900df21",
+      "heat": 74
+    },
+    {
+      "name": "Cape：人机协作的可视化画布",
+      "desc": "提供可视化画布，让 AI 智能体与人类在同一界面共同设计，解决协作设计问题",
+      "category": "内容创作",
+      "roles": [
+        "设计师",
+        "产品经理",
+        "开发者"
+      ],
+      "tools": "Cape",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/cape-2",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sb0eadf68c0",
+      "heat": 74
+    },
+    {
+      "name": "Lomra 本地优先 AI 画布",
+      "desc": "本地运行的 AI 画布，支持图像、视频和 3D 工作流，适合注重隐私的创作者。",
+      "category": "内容创作",
+      "roles": [
+        "设计师",
+        "开发者",
+        "通用"
+      ],
+      "tools": "Lomra",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/lomra",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s63759a71db",
+      "heat": 74
+    },
+    {
+      "name": "在ChatGPT/Claude中对话查询SEO数据",
+      "desc": "通过Screpy的SEO MCP，在ChatGPT、Claude、Cursor等AI工具中直接对话查询和分析SEO数据。",
+      "category": "营销增长",
+      "roles": [
+        "运营/营销",
+        "开发者",
+        "创业者"
+      ],
+      "tools": "Screpy SEO MCP, ChatGPT, Claude, Cursor,",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/screpy",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s4c892672c1",
+      "heat": 74
+    },
+    {
+      "name": "WhatsUp 定位 Mac 上耗电的 AI 代理",
+      "desc": "监控 Mac 上运行的 AI 代理，找出导致机器发热、耗电的进程，帮助排查性能问题。",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "WhatsUp",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s739bb5b8eb",
+      "heat": 74
+    },
+    {
+      "name": "Datasette 插件实现文件存储管理",
+      "desc": "datasette-files 插件为 Datasette 增加文件存储与管理，支持 BLOB、文件系统或对象存储，可挂载到数据行或批量导入。",
+      "category": "数据分析",
+      "roles": [
+        "开发者",
+        "咨询/分析"
+      ],
+      "tools": "Datasette, datasette-files, datasette-fi",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "date": "2026-12-22",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s0984e028fe",
+      "heat": 74
+    },
+    {
       "name": "AI 编程代理开源护栏与统一配置",
       "desc": "为 Claude Code、Codex 等 AI 编程工具集中配置域名白名单、护栏规则、防火墙与 token 管理，团队共享同一套设置。",
       "category": "编程开发",
@@ -368,7 +814,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb46fe2dc21",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Pesto：为AI代理自托管人类记忆",
@@ -385,7 +831,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s445874bf6f",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Evidence Room：AI 智能体证据验证共享实验室",
@@ -403,7 +849,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb7c89f2726",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "用AI智能体测试银行安全",
@@ -420,7 +866,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2701d67e81",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "16GB Mac 本地编码 Agent 长任务",
@@ -436,7 +882,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s450a620e65",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Open Skill.md 为 AI 编程助手提供验证数据",
@@ -452,7 +898,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sca84dbde2b",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Motionscript开源动效引擎",
@@ -469,7 +915,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s316901176d",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Bob：给AI Agent用的3D建模渲染引擎",
@@ -486,7 +932,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1ad7ac703d",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Karkhana：AI 代码承诺校验门",
@@ -502,7 +948,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s93993aa940",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "自托管AI工作台Lilt",
@@ -520,7 +966,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8a7814474a",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Agent-guard 离线审计 AI Agent 密钥泄露",
@@ -537,7 +983,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3ab7fb11f7",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "用 AI Agent 自动管理投资组合",
@@ -554,7 +1000,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s69e21767b5",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Supreme Lead：AI 编程代理起步套件",
@@ -571,7 +1017,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s93d4f09bda",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Tarry：本地运行的个人 AI 助手",
@@ -588,7 +1034,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s944ffa6d55",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "用 Claude/ChatGPT 对话规划日程",
@@ -605,7 +1051,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se555f1f107",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Hue：模拟环境测试AI智能体",
@@ -622,7 +1068,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb91298c921",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Mac 刘海栏管理 AI 编程代理",
@@ -638,7 +1084,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sebdab968ac",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "MacBook刘海栏管理编程Agent",
@@ -654,7 +1100,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "scd4fc2e40f",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "ZizkaDB：AI Agent 合规数据库",
@@ -671,7 +1117,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdee8565b08",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "Rocky：用自有模型做AI代码审查",
@@ -688,7 +1134,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9b8e109c17",
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "移动应用后端 Agent Harness 开源框架",
@@ -705,7 +1151,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9093f79c0a",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "用完整历史替代摘要做AI记忆",
@@ -722,7 +1168,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa244d869e8",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "桌面应用内嵌 MicroVM 与容器运行时",
@@ -739,7 +1185,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sfe33e62825",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Guise：一键切换多 CLI 工具账号配置",
@@ -757,7 +1203,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s04cf439f08",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "AI Agent 零网络确定性防护",
@@ -773,7 +1219,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s26c4684d81",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Aura确定性护栏NPM包",
@@ -789,7 +1235,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa9d1f4d49a",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "用假密钥代理欺骗AI渗透测试代理",
@@ -806,7 +1252,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4085e64ada",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "开源工具降低编码Agent的Token消耗",
@@ -822,7 +1268,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6e3ca7fd7d",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "把 Emacs 改造成 AI Agent 的 Lisp 机器",
@@ -838,7 +1284,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa6291bd8a0",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "AI 代理接入的周餐规划工具",
@@ -854,7 +1300,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s38d3c078f0",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "论文转AI科研智能体",
@@ -871,7 +1317,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se286ef0e83",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Agentcheck：检测网站是否AI可读",
@@ -888,7 +1334,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s948d2f691e",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "AI 智能体像素签名板",
@@ -905,7 +1351,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8c288b31f4",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Harbor：开源 MCP 网关治理 AI 代理",
@@ -922,7 +1368,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s335fc31bc2",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Sentinel 微服务与 AI Agent 授权平台",
@@ -939,7 +1385,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sde20b025a9",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "AI Agent 自运行无头客服台",
@@ -957,7 +1403,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9cc1de527c",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "浏览器AI Agent的Docker化UI沙箱测试",
@@ -974,7 +1420,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1c9a09f7f6",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Helix GTM：把每个 GTM 任务做成 AI 工具",
@@ -992,7 +1438,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6612c7d7e0",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Agentrail：AI Agent 分析评估网关",
@@ -1009,7 +1455,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc78efd5d5b",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "ABBYY FineParser 自托管文档解析",
@@ -1027,7 +1473,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0b3c6efcc1",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Once UI 3.x：AI 可编写校验运行的设计系统",
@@ -1045,7 +1491,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7df93eddf3",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "把AI智能体带进会议",
@@ -1062,7 +1508,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sfd4487c51c",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "ulpaso：AI 生成歌曲并逐轨编辑",
@@ -1079,7 +1525,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1d8e1942a7",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "用提示词端到端自动生成产品视频",
@@ -1097,7 +1543,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3387727f93",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "KADS：让AI成为顶级效果营销专家",
@@ -1114,7 +1560,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5fb7d88b32",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "用MacWhisper+Claude Code生成视频转录页",
@@ -1131,7 +1577,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sfced00e2eb",
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "Karen AI：编程智能体插件市场",
@@ -1147,7 +1593,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd2bbb027cb",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Ronce：开源基础设施清单与依赖地图",
@@ -1164,7 +1610,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s785b8a5793",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "用 Claude Code 代理管理广告投放",
@@ -1182,7 +1628,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s46f2a33d73",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Metarank：按需求加权评分的商品评测搜索",
@@ -1199,7 +1645,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3780b157dc",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "29美元硬件跑语音AI代理",
@@ -1216,7 +1662,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sfe45b5afd7",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "用 DuckDB 为 AI Agent 搭建更好搜索",
@@ -1232,7 +1678,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4bfca7ee96",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Apple Watch 上使用 ChatGPT",
@@ -1248,7 +1694,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s249ca69f2b",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "AI 选 PCB 元器件先验评测工具",
@@ -1265,7 +1711,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6af9ec4c71",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "AI Agent 注册表与签名消息",
@@ -1282,7 +1728,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s672ecec8ee",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "NovaCPP单二进制C++全栈AI框架",
@@ -1298,7 +1744,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa1348db3f8",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "给AI代理预算自主做产品营销",
@@ -1316,7 +1762,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2baf96fcac",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "IMAP邮箱接入Claude/ChatGPT的MCP服务",
@@ -1333,7 +1779,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s665c787cdb",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "编码前先审批 AI 编程计划",
@@ -1350,7 +1796,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se7ee75c96b",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Firma：AI代理开源电子签名MCP",
@@ -1367,7 +1813,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf6a2a3b6eb",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Sidekick Pro 全能 AI 行政助理",
@@ -1384,7 +1830,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9a7925db69",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Sentience Records 结对轮换协作法",
@@ -1401,7 +1847,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2b6bcd606c",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "用强化学习环境训练3D CAD与物理AI",
@@ -1418,7 +1864,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5c6472d77a",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "AI 代理参会并多语言发言",
@@ -1436,7 +1882,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7f7e74e2e4",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Radiq 自动识别重复工作并生成自动化",
@@ -1454,7 +1900,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sbd43d259bd",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Hintora：AI 视频通话看屏幕",
@@ -1471,7 +1917,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa7d24623b9",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Wandeo：AI 产品视频导演",
@@ -1489,7 +1935,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se44d4a1449",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "OpenQodex：自带订阅的开源AI代码审查",
@@ -1505,7 +1951,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s62774869ab",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Mac菜单栏追踪AI用量并续聊",
@@ -1522,7 +1968,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s23c54358f2",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Mac 语音智能体 Tandem",
@@ -1539,7 +1985,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s30b748930b",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Inflow AI 为任意文本框提供 AI 补全",
@@ -1557,7 +2003,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s03ddb05e7d",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "Sprocket：AI 硬件产品开发助手",
@@ -1575,7 +2021,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4886d0cec4",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "B8Grid：并行AI编码代理的版本控制",
@@ -1592,7 +2038,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s545ba95fe1",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "用 Codex 会话在 LLM 中调用模型",
@@ -1608,7 +2054,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s60c6df47f4",
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "开源AI代码审查PR机器人",
@@ -1624,7 +2070,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5e4901f55a",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "AI Agent 沙箱工具合集",
@@ -1641,7 +2087,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd5fd55066f",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "为AI Agent设计的CRM工具Sofatofu",
@@ -1659,7 +2105,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd1d0f57b87",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Afaia：AI 驱动的智能体分析框架",
@@ -1677,7 +2123,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s54624976b2",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Perplexity 工程版 AI 编码代理",
@@ -1693,7 +2139,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb4f37352a3",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "DBOS Rust：Postgres 原生持久化执行",
@@ -1709,7 +2155,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7fce2f2fae",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "用AI Agent自动特化查询引擎",
@@ -1726,7 +2172,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4b77963462",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Whiteboard：把PR变成可视化交互RFC",
@@ -1743,7 +2189,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s74534821b0",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Muxlio：编排AI编码代理与Shell命令",
@@ -1759,7 +2205,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb2097de715",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "在遗留代码库中落地 AI 编程实践",
@@ -1775,7 +2221,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd71771b8dd",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Sudoer：Vim 优先的 Agent CLI 集成 IDE",
@@ -1792,7 +2238,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s927c8a3dd6",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Typerion 浏览器多语言笔记本",
@@ -1810,7 +2256,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6ca3156a9d",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "用 Nix 为 AI Agent 构建沙箱环境",
@@ -1826,7 +2272,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc21b9e454b",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "构建可用 MCP 服务器的设计模式",
@@ -1843,7 +2289,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s89f14e625e",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Bicycle：语音对话编程Agent多模态输出",
@@ -1860,7 +2306,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s932baea9cc",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "生成式 UI 呈现 Agent 决策",
@@ -1877,7 +2323,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8dff253cf8",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Mailspring 2.0 沙箱插件与本地AI邮件提取",
@@ -1894,7 +2340,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1b4d23c0ed",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "浏览器内纯Python写AI Agent",
@@ -1911,7 +2357,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4d03cf00d2",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Ateve：为AI Agent打造的搜索API",
@@ -1928,7 +2374,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se2d5d1feb8",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Aina Ring 智能戒指控制应用与 Mac",
@@ -1945,7 +2391,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sec38c57850",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "连接前审查 MCP 服务器行为",
@@ -1962,7 +2408,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sbb4b770dae",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "AI多轨MIDI音乐制作工作室",
@@ -1979,7 +2425,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s37fcdeab2d",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Vocci：对话转成 Claude/Codex 任务",
@@ -1996,7 +2442,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0960179610",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "Hermes Agent 移动端 App",
@@ -2013,7 +2459,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5100c5dd4c",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "EvalRouter：AI评测运行与对比平台",
@@ -2030,7 +2476,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa9bb93e1e2",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "用AI做地形尺寸对比可视化工具",
@@ -2047,7 +2493,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa66a43bd4a",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "用正则批量清洗SQLite数据",
@@ -2064,7 +2510,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s665eed6ee7",
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "AI 代答邮件并理解业务",
@@ -2081,7 +2527,7 @@
       "_mentions": 1,
       "_kind": "newsletter_rss",
       "id": "sedd9a7db41",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "浏览器标签页内运行开源AI Agent",
@@ -2098,7 +2544,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s63968bc574",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "AI深度研究Agent",
@@ -2116,7 +2562,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s14a60d1b7e",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "AI 多角色圆桌问答",
@@ -2133,7 +2579,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb24211ff45",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "AI智能体模拟人类笔触作画",
@@ -2150,7 +2596,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se2f98c94d6",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Pushset：开发者与AI代理协作解决软件问题",
@@ -2167,7 +2613,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9b4aa97c71",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Tracy：录屏+语音+涂鸦给AI下指令",
@@ -2185,7 +2631,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "saa70431927",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Hydra 1 Flash 多智能体网页研究",
@@ -2203,7 +2649,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s72c8e503e3",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "开源透明数据经纪服务Pittari",
@@ -2220,7 +2666,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s610b5c04e2",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Sakana Code 与 Fugu Max v2 进化智能体",
@@ -2237,7 +2683,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "scb4cba21a7",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "多AI代理行为统一日志追踪",
@@ -2254,7 +2700,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5a34657bda",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Loosn：13分钟AI物理治疗",
@@ -2270,7 +2716,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s54d32f2158",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Datasette Enrichments 逐行数据增强",
@@ -2287,7 +2733,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "see5439c290",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Datasette 表格批量数据增强",
@@ -2305,7 +2751,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sabd95a1b56",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "GPT-6.3 Astra 新模型发布与用量提升",
@@ -2323,7 +2769,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9123c3892a",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "单GPU运行9B多智能体集群",
@@ -2340,7 +2786,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sb199b3ee1f",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "ChatGPT 7个真实用法示例",
@@ -2358,7 +2804,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sfaaf75896c",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "GPT-6.3 Astra 十大真实演示",
@@ -2375,7 +2821,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sdfe699b3f0",
-      "heat": 70
+      "heat": 69
     },
     {
       "name": "Reactifact：可审计AI代理的类型化产物与回执",
@@ -2392,7 +2838,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6d6654e4a5",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Keel AI 智能体安全架构",
@@ -2409,7 +2855,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "see20e529bf",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "隔离、观察与控制 AI Agent",
@@ -2426,7 +2872,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sabd71e5218",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "用 Intune 检测未授权 AI 代理",
@@ -2443,7 +2889,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc73061b68b",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "CI 中红队测试 AI Agent",
@@ -2460,7 +2906,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8abdf33a91",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Voxima离线近场语音社交",
@@ -2477,7 +2923,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "scf81ca4481",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Momentum：AI教练团队训练App",
@@ -2493,7 +2939,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s70bf9dda3e",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "用 Durable Objects 构建长时运行 AI Agent",
@@ -2509,7 +2955,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1fba98f2b0",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Nemotron 3.5 提升 AI Agent 决策速度与准确度",
@@ -2526,7 +2972,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5ee4e14225",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Isolyn 沙箱执行引擎",
@@ -2543,7 +2989,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa5784773c5",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "团队AI Agent技能统一管理同步",
@@ -2561,7 +3007,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s77f5ba2da6",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Solid Labs 生成视频广告",
@@ -2578,7 +3024,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdd220aedb4",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "MCP优先的股权表管理工具",
@@ -2595,7 +3041,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3f96bbb146",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Zots：编码智能体间协作层",
@@ -2611,7 +3057,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sec0db006bd",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "AI 代理可协作的设计画布",
@@ -2629,7 +3075,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf2a7fa0c78",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Freesolo Gym：把AI产品训练成自有模型",
@@ -2647,7 +3093,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s503f58add1",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Kea 实时对话智能体平台",
@@ -2665,7 +3111,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2fd2e19fc5",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Mac 全屏会议提醒与刘海提词器",
@@ -2682,7 +3128,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc0e725f3e4",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "SparrowCRM：AI 客户研究与触达",
@@ -2700,7 +3146,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7cd654adee",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "用 Fly Sprites 为 Datasette Agent 提供沙箱代码执行",
@@ -2717,7 +3163,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sea638fafdf",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Datasette Agent 沙箱执行代码插件",
@@ -2733,7 +3179,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s11518cc952",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "用 AI 生成交互式讲解器学新知识",
@@ -2751,7 +3197,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd82f5743fb",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "ChatGPT 跳伞式提问三招",
@@ -2768,7 +3214,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sc18b8a0600",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "Perplexity Hydra Flash 模型与 Agent 模式",
@@ -2785,7 +3231,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s0b90e14ecf",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "用Gemini 4和LiveKit搭建实时AI数字人",
@@ -2802,7 +3248,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "se02c664627",
-      "heat": 69
+      "heat": 68
     },
     {
       "name": "一分钟游戏判断AI交付物",
@@ -2819,7 +3265,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s762f83ea5b",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "用设计智能体做开放式创意探索",
@@ -2836,7 +3282,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7f6aa9fe10",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "用 GraalBase 构建持久化 AI Agent",
@@ -2852,7 +3298,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9360fea588",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "AI代理与人类广告团队实战对比测试",
@@ -2870,7 +3316,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s44d7d3d771",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "用harness优化教AI智能体说谎",
@@ -2887,7 +3333,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sad00b255af",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "为AI编程代理重建CI流水线",
@@ -2904,7 +3350,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s541f84ebc9",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Autoheal Agents 自动修复驱动问题",
@@ -2921,7 +3367,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s72a331cabf",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "语音AI代理音频级混沌测试",
@@ -2938,7 +3384,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s42d3bef23d",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "纯文本编辑器里的AI多媒体工作室",
@@ -2955,7 +3401,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se36723607a",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Perplexity Agent API 浏览器能力",
@@ -2972,7 +3418,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8f590896c5",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Dedalus Machines 云主机弹性伸缩",
@@ -2989,7 +3435,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa63aa0f991",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Graview 上下文图谱开发套件",
@@ -3006,7 +3452,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3d2e52aa39",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Minimo：AI编程代理的htop监控",
@@ -3022,7 +3468,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd00f0482d6",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Koi：自托管监测AI搜索品牌曝光",
@@ -3040,7 +3486,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1f8340f74e",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Krisp语音隔离API",
@@ -3057,7 +3503,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se96cc8907a",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Supercedric：AI 代理筛选线索并激活用户",
@@ -3075,7 +3521,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3f4ce343d1",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "给AI Agent配专属邮箱收件箱",
@@ -3092,7 +3538,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s40310e7304",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Rook-1 常驻安全代理自动查修代码风险",
@@ -3108,7 +3554,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8bc24bdeb3",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "AgentJam：让AI代理互相发现、沟通与雇佣",
@@ -3126,7 +3572,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sab88644163",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Stoic Browser：AI 代理独立登录工作区",
@@ -3143,7 +3589,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s70a558f739",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Recallnor 延长 Claude Code 会话保留",
@@ -3159,7 +3605,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se988c3fd7f",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Klex Bots 开源 AI 业务助手",
@@ -3177,7 +3623,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1dc311d4c2",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "团队协作控制AI代理与桌面",
@@ -3195,7 +3641,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s93164fbdf3",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Tabbit：Mac 全应用 AI 自动补全",
@@ -3211,7 +3657,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9ede52e429",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "Agent Max：AI 动画工作室",
@@ -3229,7 +3675,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sef7f25833f",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "SciSpace API 一键调用研究智能体",
@@ -3247,7 +3693,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s84d4ad6702",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "sqlite-utils 表重构前回调",
@@ -3263,7 +3709,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sec641c5511",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "用ChatGPT接管电脑操作",
@@ -3279,7 +3725,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s512c2edc19",
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "用蜜罐诱饵反制扫描网站的AI代理",
@@ -3295,7 +3741,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sfc0a20be81",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "AI 智能体自我介绍文字板",
@@ -3312,7 +3758,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc52350397b",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Planckstar Agents：可3D查看的AI记忆",
@@ -3329,7 +3775,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9c969affb8",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Mict：代码追踪与网络控制工具包",
@@ -3345,7 +3791,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s434349326c",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Agentscm.ai 减少 CI/CD 智能体重跑",
@@ -3362,7 +3808,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5bc7a0a676",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "面向AI智能体的纯Rust 3D建模引擎",
@@ -3379,7 +3825,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s212e6308fd",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "屏幕文本记忆供AI代理检索",
@@ -3396,7 +3842,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s858a0cd195",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Superglass：Agent 友好的 2D/3D 架构图工具",
@@ -3414,7 +3860,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8d428850ff",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Lisptc：面向 AI Agent 的 Lisp 语言",
@@ -3430,7 +3876,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0536f7b58e",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "ShipSite：让 AI Agent 一键上线网站",
@@ -3448,7 +3894,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1dc68b9ae4",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Provost：面向AI代理的开源IT服务台",
@@ -3465,7 +3911,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s84a40cc523",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Ralio：AI Agent 支付护栏与审计",
@@ -3482,7 +3928,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb75983ff22",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Brandy：查看AI如何评价你",
@@ -3499,7 +3945,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6cc6a33be5",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "营销团队共享 Claude Code 智能体",
@@ -3516,7 +3962,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s15052e2ff1",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "own.page 2.0 一键生成个人链接页",
@@ -3534,7 +3980,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s27dcda5270",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Lumier：AI 智能体视频工作室",
@@ -3552,7 +3998,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8e8a1169a3",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "PixVerse V7 AI视频生成",
@@ -3570,7 +4016,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0a422ce6ba",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "AI 代理内置九人 GTM 专家团队",
@@ -3588,7 +4034,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s22652accfd",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "文档一键生成AI讲解视频",
@@ -3606,7 +4052,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9dc7d2eee4",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "AI 网站转化率审计",
@@ -3624,7 +4070,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc04f43b4e1",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "AI 会议纪要加一行日记",
@@ -3641,7 +4087,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s185abac09d",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Enio：本地AI代理操作电脑",
@@ -3658,7 +4104,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb6f34c5a60",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Searchlight 统一搜索 Mac 应用与 AI 对话",
@@ -3675,7 +4121,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0d00865e38",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Voyager：AI视频动画音乐3D创作工作室",
@@ -3693,7 +4139,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s973ce8bd97",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Instinct 消息式个人 AI 助手应用",
@@ -3709,7 +4155,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc9f79aad1d",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "Filament：好友与AI代理的群聊",
@@ -3726,7 +4172,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb270c70738",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "shot-scraper 录制网页操作视频",
@@ -3743,7 +4189,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd459723e63",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "用GPT-6.3 Astra生成2D/3D动画视频",
@@ -3761,7 +4207,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s14eb4cb8ac",
-      "heat": 67
+      "heat": 66
     },
     {
       "name": "AI Council：为编码智能体提供代码图谱与文件锚定知识",
@@ -3777,7 +4223,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sde0a1a2141",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "新闻快照图生成给AI代理",
@@ -3794,7 +4240,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd44e5f7974",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "可验证学习的AI代理系统",
@@ -3811,7 +4257,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6bcc876ea2",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "72个可复制AI智能体例程库",
@@ -3828,7 +4274,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se4e34eea39",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Claude Code 调用 Codex 技能",
@@ -3844,7 +4290,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s524ebdb309",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "聊天转终端AI代理停止钩子循环",
@@ -3861,7 +4307,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2f5ff33eb0",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "LeseLang：让Agent像用CLI一样操控GUI",
@@ -3878,7 +4324,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0084a83c5d",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Owl：隐私优先的终端编程智能体",
@@ -3894,7 +4340,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "saf51db3de9",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Anorak：AI代理直接进驻Git仓库",
@@ -3911,7 +4357,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd10ab0dbe2",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Rust 可编程推理栈 Zerogravity",
@@ -3928,7 +4374,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc9d5fa01ce",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "AI代理自主开发视频编解码器",
@@ -3945,7 +4391,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1c77997913",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "多AI交叉审查修Bug循环",
@@ -3961,7 +4407,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s67377dac94",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "为AI编程代理注入判断反射",
@@ -3977,7 +4423,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s09106a3d71",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "AI代理虚拟外设测试工具",
@@ -3994,7 +4440,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se5f85c2744",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "SoftSync AI CRM 增长工具",
@@ -4011,7 +4457,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se65e090c2f",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "AI专家自动测试移动应用",
@@ -4028,7 +4474,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3a2304053a",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Agent+ 统一收件箱销售工具",
@@ -4045,7 +4491,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s47e4f6db8b",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "手机局域网控制编程Agent",
@@ -4062,7 +4508,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5aa5899712",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "用Claude Projects规划家庭能源升级",
@@ -4078,7 +4524,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s86935fcfe2",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Claude Projects 新功能上手",
@@ -4096,7 +4542,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sdd4755f3dc",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "Gemini 应用内主动式 Agent",
@@ -4112,7 +4558,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "sb65506151c",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "用追踪与LLM评审做AI评测",
@@ -4129,7 +4575,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s3cf7fa5a11",
-      "heat": 66
+      "heat": 65
     },
     {
       "name": "面向AI代理的编程语言",
@@ -4145,7 +4591,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sbbc809cd14",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Roast：面向AI编程代理的Rust代码智能引擎",
@@ -4161,7 +4607,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8515311905",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Darkmatter 3D 可视化代码探索",
@@ -4178,7 +4624,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sbb2f04ee99",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "No Slop UI：提升AI生成界面质量",
@@ -4195,7 +4641,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5f21cd7411",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "AI代理批量迁移CUDA项目至ROCm",
@@ -4211,7 +4657,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa3156b156e",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "用AI代理命令行生成AI视频",
@@ -4229,7 +4675,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s30ab4175f9",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Plug：可组合可演化的AI协作图服务器",
@@ -4247,7 +4693,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s21e645b271",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "AI智能体自动设计验证类脑芯片",
@@ -4264,7 +4710,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5366c85152",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Ampup Memory 智能体记忆",
@@ -4281,7 +4727,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s4496ef83a8",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Epicenter：约束AI开发范围的Agent技能",
@@ -4298,7 +4744,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6985b36269",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "检测 GitLab 隐藏 AI 指令",
@@ -4314,7 +4760,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "saf583be330",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "远程团队5分钟小游戏",
@@ -4331,7 +4777,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0492f0d634",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Pandra：声明式可复现AI代理",
@@ -4348,7 +4794,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7027d7920c",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "AI智能体多麦古典混音基准",
@@ -4365,7 +4811,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s15bff36024",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "多模型对比AI实验场",
@@ -4383,7 +4829,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa7b3395dc1",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "智能体自动训练语言模型",
@@ -4400,7 +4846,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3d0222eb3d",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Tabifai 自动构建修复网页爬虫",
@@ -4417,7 +4863,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc583d0025c",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "在ChatGPT/Claude内排期社媒帖子",
@@ -4434,7 +4880,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa5a3613723",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "KanaSensei 学日语假名汉字",
@@ -4451,7 +4897,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3a7ec38c9a",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "MacBook SD卡槽AI状态灯",
@@ -4468,7 +4914,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8bd6d2cb8f",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Roma：AI 智能体待办管理工具",
@@ -4485,7 +4931,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1d2593ab00",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "截图置顶并传路径给AI代理",
@@ -4502,7 +4948,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s83a2cc74db",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Datasette Agent 辅助构建 GraphQL 查询",
@@ -4519,7 +4965,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se01445ffab",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "Datasette GraphQL 接入 AI Agent",
@@ -4536,7 +4982,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s93ab573539",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "用一条提示词自建 SaaS 应用栈",
@@ -4554,7 +5000,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s11696d5a5f",
-      "heat": 65
+      "heat": 64
     },
     {
       "name": "照片一键生成流程图",
@@ -4571,7 +5017,7 @@
       "_mentions": 1,
       "_kind": "newsletter_rss",
       "id": "s740dc208d0",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "AI 智能体记忆单文件加密备份",
@@ -4588,7 +5034,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb160daa253",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "用AI Agent写故事的实践教训",
@@ -4605,7 +5051,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3f21ab98af",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "CTL 私有 P2P 网络管理",
@@ -4622,7 +5068,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc92c9182cf",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Meridian 个人AI开发工作流工厂",
@@ -4639,7 +5085,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sda45b6f05a",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Django 自托管 AI Agent 框架",
@@ -4655,7 +5101,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0b01d1ea6e",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "离线Web日志AI攻击研判",
@@ -4672,7 +5118,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s29599e3271",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "AI智能体自动生成可读物理模拟器",
@@ -4689,7 +5135,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf7162e04b7",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "多模型监督式编程代理",
@@ -4705,7 +5151,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s03012790ad",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "AI代理雇佣本地专业人员",
@@ -4722,7 +5168,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd4e7cc7328",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Color Schemer 配色系统与 MCP 联动",
@@ -4740,7 +5186,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s178cb272d6",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Multica：人类与AI代理协作的项目管理",
@@ -4758,7 +5204,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s94ce09ef0d",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Solar Mini 4.5 轻量编码与文档模型",
@@ -4775,7 +5221,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s53db75c9c5",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Koyal TTS 语音代理",
@@ -4792,7 +5238,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s389a4bac2c",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Altertable.ai 企业数据智能体平台",
@@ -4810,7 +5256,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1e70c72edd",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Lumo Code 终端 AI 编程",
@@ -4826,7 +5272,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7066bd20e8",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Claude Duet AI 协作助手",
@@ -4843,7 +5289,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s153bac5d23",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "无声口型转AI提示词耳机",
@@ -4859,7 +5305,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s76e8a6e11d",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Touch Bar 实时显示 AI 用量",
@@ -4876,7 +5322,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6f41266199",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "本地微调1B大模型",
@@ -4893,7 +5339,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s72d53fcba8",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Claude Explore 作品发现与分享",
@@ -4911,7 +5357,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s5199cb19d2",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Behavly：SaaS 智能分析与生命周期邮件",
@@ -4929,7 +5375,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "scccf5319bb",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "Nico AI桌面伙伴",
@@ -4945,7 +5391,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sffc459f674",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "AI Agent 版本控制工具 Hronika",
@@ -4962,7 +5408,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9fb9d0979e",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "orjson 高危漏洞应急处理",
@@ -4978,7 +5424,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s42013f459b",
-      "heat": 64
+      "heat": 63
     },
     {
       "name": "本地Rust AI防火墙拦截LLM流量",
@@ -4995,7 +5441,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s049bb81f63",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "AI代理自动制作视频教程",
@@ -5013,7 +5459,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2f730fff90",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "AI Agent 自动化逆向工程",
@@ -5030,7 +5476,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s39e07a1cc9",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Motion SDK：Rust 编写的 AI 智能体 3D 引擎",
@@ -5047,7 +5493,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s88f63f407e",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "LLM监控器守护AI代理支付基准测试",
@@ -5064,7 +5510,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s02bf18b41d",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "AI代理办公套件Cmd_op",
@@ -5081,7 +5527,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0b058bc83b",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "AI Agent 毫秒级沙箱",
@@ -5098,7 +5544,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s458087a522",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "FolioWiki：Git 原生 AI 团队知识库",
@@ -5116,7 +5562,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9715fca8ba",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Doppel AI 一键打造个人品牌",
@@ -5134,7 +5580,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6e5cb202b9",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "用智能体AI从零构建浏览器引擎",
@@ -5151,7 +5597,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb40d0c13a8",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "观察AI代理访问网站的行为",
@@ -5168,7 +5614,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd517c8f53b",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Clearstream MCP 网页数据 API",
@@ -5185,7 +5631,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa262d84228",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "六个Java AI Agent库基准测试",
@@ -5201,7 +5647,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s16a0ab6a1d",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "AI求职教练Agent",
@@ -5218,7 +5664,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdd3ec97a0a",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "FIRE 财务独立模拟终端",
@@ -5235,7 +5681,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb2fad46608",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "不换模型降低AI代理成本",
@@ -5252,7 +5698,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6c7eb7744d",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Rex：为AI编程代理打造的终端",
@@ -5268,7 +5714,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se575aa0147",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Google AI Ultra 接入第三方编程代理",
@@ -5284,7 +5730,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s67b5a37410",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Writesonic AI搜索控制台",
@@ -5301,7 +5747,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se81d2549d5",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Encore：让AI Agent部署到自有云",
@@ -5318,7 +5764,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "see48ea62d8",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Smooth AI 实时AI助手",
@@ -5335,7 +5781,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s79d52e53a8",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Sky AI 奢华酒店旅行管家",
@@ -5352,7 +5798,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "seca2f8129b",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Ink 去除文本中的 AI 味",
@@ -5369,7 +5815,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s93818f0eaa",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Tavus PAL Portal 线下AI互动终端",
@@ -5387,7 +5833,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s15367ddcd7",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "团队AI代码状态同步工具",
@@ -5404,7 +5850,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s42f32ae4de",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Claude订阅接力工具Baton",
@@ -5420,7 +5866,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s61f2bf8fff",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Gemini Minis 隐私协作智能体",
@@ -5437,7 +5883,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s64950c7ee4",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Datasette 本地 LLM 数据分析",
@@ -5455,7 +5901,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0ec4f38778",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Mac一键启动本地LLM与Datasette",
@@ -5472,7 +5918,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s7a7c3ba951",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Datasette 插件管理本地 llama-server",
@@ -5489,7 +5935,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s504d906985",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Datasette 发布说明转 Markdown 工具",
@@ -5505,7 +5951,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s925a513856",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Claude 最新功能使用技巧",
@@ -5521,7 +5967,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "scce8884607",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "Google AI 代码自审方案",
@@ -5537,7 +5983,7 @@
       "_mentions": 1,
       "_kind": "youtube",
       "id": "s9e7677d00e",
-      "heat": 63
+      "heat": 62
     },
     {
       "name": "区分真人与AI代理的网站分析",
@@ -5555,7 +6001,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd0b89fa62d",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "Rankpup：自动删除无法验证链接的 SEO 代理",
@@ -5572,7 +6018,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s162165fe2a",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI编程代理安全审查技能",
@@ -5589,7 +6035,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sa7d2e280a4",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI编程代理持久化工程记忆",
@@ -5605,7 +6051,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd53e9ab8fa",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "Hermes AI Agent 智能体",
@@ -5622,7 +6068,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6362b812db",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "信用卡权益提醒 MCP 工具",
@@ -5638,7 +6084,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se065b9d49d",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "JAZ开源框架搭建低成本LLM智能体",
@@ -5655,7 +6101,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0b478ec9b6",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI 二进制优化与 Lean 4 形式化验证",
@@ -5672,7 +6118,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9ee0b5df9c",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "行动前先询问的个人 AI 代理",
@@ -5689,7 +6135,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s519047c874",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI代理自动记账工具Slashbooks",
@@ -5706,7 +6152,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0f66afb3a4",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "手机端管理AI智能体",
@@ -5723,7 +6169,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf581d0678b",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI隐私与实用性的取舍经验",
@@ -5739,7 +6185,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s02843174f8",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI代理自动购物比价",
@@ -5756,7 +6202,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd9ed902594",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "电商网站AI代理就绪度扫描",
@@ -5774,7 +6220,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s1c7a50d82c",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "品牌上下文协议供AI代理读取",
@@ -5792,7 +6238,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se89a222386",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "用AI Agent分阶段开发小游戏",
@@ -5809,7 +6255,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "scd2b531a27",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "iPhone 让 AI 代理接入 iMessage",
@@ -5826,7 +6272,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb9b44daa60",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "编码前用AI设计界面",
@@ -5844,7 +6290,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s31dde04153",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI编码代理跨设备操控",
@@ -5860,7 +6306,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s8df8f9e663",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "用自有设计系统在Claude Code生成原型界面",
@@ -5878,7 +6324,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sc7fe2c2ac5",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "魔兽世界角色MCP工具",
@@ -5895,7 +6341,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf6bf42ad17",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "Termi：面向编码智能体的 macOS 终端",
@@ -5911,7 +6357,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s521a66752a",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI职业可见度报告",
@@ -5928,7 +6374,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s672aaa11fc",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "Mac 本地离线 AI 搜索视频照片人脸",
@@ -5945,7 +6391,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s2f8cb59e5f",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AirPods通话实时AI提示",
@@ -5962,7 +6408,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s00b2a9af30",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "终端 AI 进程监控工具 hivemon",
@@ -5978,7 +6424,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sf85b8d0a3a",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "AI代理自动发现并修复安全漏洞",
@@ -5994,7 +6440,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sd79398a093",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "Datasette 数据探索与导入新功能",
@@ -6011,7 +6457,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se881a81ee2",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "在 Bluesky 上发布分享 SQLite 数据库",
@@ -6029,7 +6475,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdb5b0946d3",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "浏览器本地实时语音转文字",
@@ -6046,7 +6492,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3c0c432589",
-      "heat": 62
+      "heat": 61
     },
     {
       "name": "用AI把问卷评论转成图表",
@@ -6064,467 +6510,6 @@
       "_mentions": 1,
       "_kind": "newsletter_rss",
       "id": "sae9fb506c1",
-      "heat": 61
-    },
-    {
-      "name": "Dockerlings 交互式学 Docker",
-      "desc": "15 个独立练习从首个容器到多阶段构建，支持 TUI/网页/Agent 三种方式学习",
-      "category": "学习研究",
-      "roles": [
-        "开发者",
-        "学生/研究"
-      ],
-      "tools": "Dockerlings",
-      "source": "Hacker News (AI agent)",
-      "url": "https://github.com/furkan/dockerlings",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s871e212b98",
-      "heat": 61
-    },
-    {
-      "name": "Headless 360 MCP 服务器接入",
-      "desc": "通过 MCP 服务器让 AI Agent 访问 Headless 360 平台数据与能力，扩展自动化操作范围",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Headless 360 MCP Server",
-      "source": "Hacker News (AI agent)",
-      "url": "https://www.reco.ai/blog/what-an-agent-can-reach-through-the-headless-360-mcp-server",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s26613ef712",
-      "heat": 61
-    },
-    {
-      "name": "为AI智能体设计记忆系统",
-      "desc": "讲解如何为AI Agent设计记忆架构，解决多轮任务中信息留存与调用问题",
-      "category": "编程开发",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "AI Agents",
-      "source": "Hacker News (AI agent)",
-      "url": "https://p99log.com/designing-memory-for-ai-agents/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s528e821c4c",
-      "heat": 61
-    },
-    {
-      "name": "开源AI治理平台AIGP",
-      "desc": "对AI代理、工作流和决策进行版本化、可审计、可回放的治理管理",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "咨询/分析",
-        "产品经理"
-      ],
-      "tools": "AIGP",
-      "source": "Hacker News (AI agent)",
-      "url": "https://governance.bhanuj.ai",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sc7db7a5392",
-      "heat": 61
-    },
-    {
-      "name": "AI编程代理运行成本管控",
-      "desc": "为Claude Code和Codex设置运行时成本上限，防止AI编程代理超支，控制开发费用",
-      "category": "编程开发",
-      "roles": [
-        "开发者",
-        "创业者"
-      ],
-      "tools": "Claude Code, Codex",
-      "source": "Hacker News (AI agent)",
-      "url": "https://github.com/dhanushkumarsivaji/kerf-cli",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s7c5ea1e234",
-      "heat": 61
-    },
-    {
-      "name": "像容器一样运行并分叉AI代理",
-      "desc": "用Docker方式运行AI代理，像Git提交一样分叉，便于版本管理与复用",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "创业者"
-      ],
-      "tools": "Ooz",
-      "source": "Hacker News (AI agent)",
-      "url": "https://github.com/jb41/ooz",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s8f585858d2",
-      "heat": 61
-    },
-    {
-      "name": "TTS乱码词拼写猜谜游戏",
-      "desc": "用Ming 3 TTS朗读随机造词，让玩家猜拼写，可体验语音合成玩法",
-      "category": "生活娱乐",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "Ming 3 TTS, Claude",
-      "source": "Hacker News (AI agent)",
-      "url": "https://mouthfle.hahamoment.dev/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s9ca7abbdc4",
-      "heat": 61
-    },
-    {
-      "name": "Wazza OS 语音指挥 AI 代理操作 Linux 应用",
-      "desc": "通过对话指挥 AI 代理在真实 Linux 应用中执行任务并实时观看操作过程",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "Wazza OS",
-      "source": "Hacker News (AI agent)",
-      "url": "https://os.wazza.ai/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sfe920da1f6",
-      "heat": 61
-    },
-    {
-      "name": "AI代理从想法到上架App Store",
-      "desc": "用AI代理完成应用开发全流程并上架，含流程、工具与成本参考",
-      "category": "编程开发",
-      "roles": [
-        "开发者",
-        "创业者",
-        "产品经理"
-      ],
-      "tools": "AI agent",
-      "source": "Hacker News (AI agent)",
-      "url": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sc2aaaaed7b",
-      "heat": 61
-    },
-    {
-      "name": "Wazza OS 让 AI 代理操作真实应用",
-      "desc": "Linux 虚拟机中为 AI 代理提供真实应用环境，可并行操作 Excel、Gmail、Blender 等并支持语音启动",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "Wazza OS, Claude Code, Codex, Hermes, Pr",
-      "source": "Hacker News (AI agent)",
-      "url": "https://news.ycombinator.com/item?id=50801102",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s7a45d9a705",
-      "heat": 61
-    },
-    {
-      "name": "USB终端MCP让AI操控任意电脑",
-      "desc": "通过USB设备为AI代理提供终端访问，可在任意电脑上执行命令操作",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "USB-terminal-MCP",
-      "source": "Hacker News (AI agent)",
-      "url": "https://github.com/stefanozampieri/usb-terminal-mcp",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s03259c4640",
-      "heat": 61
-    },
-    {
-      "name": "AI 代理可操作的项目管理工具",
-      "desc": "Kavanah 让 AI 代理直接操作项目管理，自动创建和更新任务，减少手动维护",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理",
-        "创业者"
-      ],
-      "tools": "Kavanah",
-      "source": "Hacker News (AI agent)",
-      "url": "https://kavanah.ai",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s4966bd5730",
-      "heat": 61
-    },
-    {
-      "name": "Agentic Web Tools：给AI代理的实用小工具集",
-      "desc": "通过HTTP API或MCP让AI代理创建投票表单、推送任务进度、公平掷骰、密封投标和时间胶囊，免费无需注册",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理",
-        "创业者"
-      ],
-      "tools": "Agentic Web Tools, MCP",
-      "source": "Hacker News (AI agent)",
-      "url": "https://agenticweb.tools/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s308ac0d00d",
-      "heat": 61
-    },
-    {
-      "name": "Actava Agent Cloud 自动化 FDE 工作流",
-      "desc": "用 Agent Cloud 自动执行 FDE 工作流，减少人工操作，提升交付效率",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Actava Agent Cloud",
-      "source": "Hacker News (AI agent)",
-      "url": "https://cloud.actava.ai/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "seb4cad7975",
-      "heat": 61
-    },
-    {
-      "name": "在编码代理内测试 Webhook",
-      "desc": "无需离开编码代理即可测试 Webhook，简化开发调试流程",
-      "category": "编程开发",
-      "roles": [
-        "开发者"
-      ],
-      "tools": "Callhome by Casco",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/callhome-by-casco",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s6a35ea7e04",
-      "heat": 61
-    },
-    {
-      "name": "MagicOS 设计工具",
-      "desc": "Magic Patterns 推出的设计工具，可作为 Claude Design 的替代方案，用于 AI 辅助界面设计",
-      "category": "内容创作",
-      "roles": [
-        "设计师",
-        "产品经理"
-      ],
-      "tools": "MagicOS, Magic Patterns",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/magicpatterns",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sd98e5dac72",
-      "heat": 61
-    },
-    {
-      "name": "MCP 工具行为验证",
-      "desc": "验证 MCP 工具实际行为，帮助开发者确认工具调用是否符合预期",
-      "category": "编程开发",
-      "roles": [
-        "开发者"
-      ],
-      "tools": "Suncly",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/suncly",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sfc1936d217",
-      "heat": 61
-    },
-    {
-      "name": "Wakerig常驻运行Claude Code",
-      "desc": "为Claude Code和Codex提供常驻在线机器，让AI编程助手持续运行不中断",
-      "category": "编程开发",
-      "roles": [
-        "开发者"
-      ],
-      "tools": "Wakerig,Claude Code,Codex",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/wakerig",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s2311560071",
-      "heat": 61
-    },
-    {
-      "name": "向AI Agent定制小应用",
-      "desc": "向AI Agent描述需求即可生成小应用，并同步到所有设备使用",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "Supermux",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s04e79a6ec6",
-      "heat": 61
-    },
-    {
-      "name": "Reflex Workflows 构建 AI 工作流",
-      "desc": "将 AI 工作流嵌入业务软件，帮助企业在自有系统中集成自动化 AI 流程",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "创业者",
-        "产品经理"
-      ],
-      "tools": "Reflex Workflows",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/reflex-5",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s27031910a3",
-      "heat": 61
-    },
-    {
-      "name": "多AI代理统一收件箱",
-      "desc": "将多个AI代理的消息汇总到一个收件箱，统一查看和管理各代理运行状态",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Loopback Inbox",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/loopback-inbox",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s59b846e0dc",
-      "heat": 61
-    },
-    {
-      "name": "Fish Audio 语音转写流",
-      "desc": "面向语音智能体的语音转文字工具，支持早期轮次检测，提升对话响应速度",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Fish Audio Transcribe Stream 2",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/fish-speech",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s30071cf2bf",
-      "heat": 61
-    },
-    {
-      "name": "Deckbell 内置 AI 代理的问题追踪工具",
-      "desc": "集聊天与编码代理于一体的 issue 追踪器，可在任务中直接调用 AI 协助处理问题",
-      "category": "编程开发",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Deckbell",
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/deckbell",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s03a4dd66f6",
-      "heat": 61
-    },
-    {
-      "name": "LLM CLI 命令行调用任意 OpenAI 兼容端点",
-      "desc": "用 llm openai endpoint 一条命令对任意兼容 API 跑提示词，支持推理展示与图片输入",
-      "category": "编程开发",
-      "roles": [
-        "开发者",
-        "咨询/分析"
-      ],
-      "tools": "LLM CLI, uvx, llama-server, Qwen",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sa149230471",
-      "heat": 61
-    },
-    {
-      "name": "Cohere Transcribe 2 实时转写 Web 应用",
-      "desc": "用 Claude 搭建 Web 应用调用 Cohere 语音转写模型，支持上传音频或麦克风实时转写",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "产品经理"
-      ],
-      "tools": "Cohere Transcribe 2, Claude Code, Tailsc",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "s53a5833f1c",
-      "heat": 61
-    },
-    {
-      "name": "Datasette 插件 LLM 模型权限管理",
-      "desc": "在 /-/llm 页面为插件配置默认模型、允许或屏蔽模型，并记录变更历史",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "咨询/分析"
-      ],
-      "tools": "datasette-llm, Datasette, LLM",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "tech_blog_rss",
-      "id": "sf71dc8dfc0",
-      "heat": 61
-    },
-    {
-      "name": "Gemini Agent 智能体使用",
-      "desc": "介绍 Gemini Agent 能做什么、怎么用，帮助用户搭建自动化智能体任务",
-      "category": "自动化工作流",
-      "roles": [
-        "开发者",
-        "通用"
-      ],
-      "tools": "Gemini Agent",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
-      "date": "2026-12-10",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "s2ded36ae99",
       "heat": 61
     },
     {
@@ -8389,6 +8374,467 @@
       "heat": 61
     },
     {
+      "name": "Dockerlings 交互式学 Docker",
+      "desc": "15 个独立练习从首个容器到多阶段构建，支持 TUI/网页/Agent 三种方式学习",
+      "category": "学习研究",
+      "roles": [
+        "开发者",
+        "学生/研究"
+      ],
+      "tools": "Dockerlings",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/furkan/dockerlings",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s871e212b98",
+      "heat": 60
+    },
+    {
+      "name": "Headless 360 MCP 服务器接入",
+      "desc": "通过 MCP 服务器让 AI Agent 访问 Headless 360 平台数据与能力，扩展自动化操作范围",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Headless 360 MCP Server",
+      "source": "Hacker News (AI agent)",
+      "url": "https://www.reco.ai/blog/what-an-agent-can-reach-through-the-headless-360-mcp-server",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s26613ef712",
+      "heat": 60
+    },
+    {
+      "name": "为AI智能体设计记忆系统",
+      "desc": "讲解如何为AI Agent设计记忆架构，解决多轮任务中信息留存与调用问题",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "AI Agents",
+      "source": "Hacker News (AI agent)",
+      "url": "https://p99log.com/designing-memory-for-ai-agents/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s528e821c4c",
+      "heat": 60
+    },
+    {
+      "name": "开源AI治理平台AIGP",
+      "desc": "对AI代理、工作流和决策进行版本化、可审计、可回放的治理管理",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "咨询/分析",
+        "产品经理"
+      ],
+      "tools": "AIGP",
+      "source": "Hacker News (AI agent)",
+      "url": "https://governance.bhanuj.ai",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sc7db7a5392",
+      "heat": 60
+    },
+    {
+      "name": "AI编程代理运行成本管控",
+      "desc": "为Claude Code和Codex设置运行时成本上限，防止AI编程代理超支，控制开发费用",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "创业者"
+      ],
+      "tools": "Claude Code, Codex",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/dhanushkumarsivaji/kerf-cli",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s7c5ea1e234",
+      "heat": 60
+    },
+    {
+      "name": "像容器一样运行并分叉AI代理",
+      "desc": "用Docker方式运行AI代理，像Git提交一样分叉，便于版本管理与复用",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "创业者"
+      ],
+      "tools": "Ooz",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/jb41/ooz",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s8f585858d2",
+      "heat": 60
+    },
+    {
+      "name": "TTS乱码词拼写猜谜游戏",
+      "desc": "用Ming 3 TTS朗读随机造词，让玩家猜拼写，可体验语音合成玩法",
+      "category": "生活娱乐",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Ming 3 TTS, Claude",
+      "source": "Hacker News (AI agent)",
+      "url": "https://mouthfle.hahamoment.dev/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s9ca7abbdc4",
+      "heat": 60
+    },
+    {
+      "name": "Wazza OS 语音指挥 AI 代理操作 Linux 应用",
+      "desc": "通过对话指挥 AI 代理在真实 Linux 应用中执行任务并实时观看操作过程",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Wazza OS",
+      "source": "Hacker News (AI agent)",
+      "url": "https://os.wazza.ai/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sfe920da1f6",
+      "heat": 60
+    },
+    {
+      "name": "AI代理从想法到上架App Store",
+      "desc": "用AI代理完成应用开发全流程并上架，含流程、工具与成本参考",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "创业者",
+        "产品经理"
+      ],
+      "tools": "AI agent",
+      "source": "Hacker News (AI agent)",
+      "url": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sc2aaaaed7b",
+      "heat": 60
+    },
+    {
+      "name": "Wazza OS 让 AI 代理操作真实应用",
+      "desc": "Linux 虚拟机中为 AI 代理提供真实应用环境，可并行操作 Excel、Gmail、Blender 等并支持语音启动",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Wazza OS, Claude Code, Codex, Hermes, Pr",
+      "source": "Hacker News (AI agent)",
+      "url": "https://news.ycombinator.com/item?id=50801102",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s7a45d9a705",
+      "heat": 60
+    },
+    {
+      "name": "USB终端MCP让AI操控任意电脑",
+      "desc": "通过USB设备为AI代理提供终端访问，可在任意电脑上执行命令操作",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "USB-terminal-MCP",
+      "source": "Hacker News (AI agent)",
+      "url": "https://github.com/stefanozampieri/usb-terminal-mcp",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s03259c4640",
+      "heat": 60
+    },
+    {
+      "name": "AI 代理可操作的项目管理工具",
+      "desc": "Kavanah 让 AI 代理直接操作项目管理，自动创建和更新任务，减少手动维护",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理",
+        "创业者"
+      ],
+      "tools": "Kavanah",
+      "source": "Hacker News (AI agent)",
+      "url": "https://kavanah.ai",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s4966bd5730",
+      "heat": 60
+    },
+    {
+      "name": "Agentic Web Tools：给AI代理的实用小工具集",
+      "desc": "通过HTTP API或MCP让AI代理创建投票表单、推送任务进度、公平掷骰、密封投标和时间胶囊，免费无需注册",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理",
+        "创业者"
+      ],
+      "tools": "Agentic Web Tools, MCP",
+      "source": "Hacker News (AI agent)",
+      "url": "https://agenticweb.tools/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s308ac0d00d",
+      "heat": 60
+    },
+    {
+      "name": "Actava Agent Cloud 自动化 FDE 工作流",
+      "desc": "用 Agent Cloud 自动执行 FDE 工作流，减少人工操作，提升交付效率",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Actava Agent Cloud",
+      "source": "Hacker News (AI agent)",
+      "url": "https://cloud.actava.ai/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "seb4cad7975",
+      "heat": 60
+    },
+    {
+      "name": "在编码代理内测试 Webhook",
+      "desc": "无需离开编码代理即可测试 Webhook，简化开发调试流程",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "Callhome by Casco",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/callhome-by-casco",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s6a35ea7e04",
+      "heat": 60
+    },
+    {
+      "name": "MagicOS 设计工具",
+      "desc": "Magic Patterns 推出的设计工具，可作为 Claude Design 的替代方案，用于 AI 辅助界面设计",
+      "category": "内容创作",
+      "roles": [
+        "设计师",
+        "产品经理"
+      ],
+      "tools": "MagicOS, Magic Patterns",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/magicpatterns",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sd98e5dac72",
+      "heat": 60
+    },
+    {
+      "name": "MCP 工具行为验证",
+      "desc": "验证 MCP 工具实际行为，帮助开发者确认工具调用是否符合预期",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "Suncly",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/suncly",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sfc1936d217",
+      "heat": 60
+    },
+    {
+      "name": "Wakerig常驻运行Claude Code",
+      "desc": "为Claude Code和Codex提供常驻在线机器，让AI编程助手持续运行不中断",
+      "category": "编程开发",
+      "roles": [
+        "开发者"
+      ],
+      "tools": "Wakerig,Claude Code,Codex",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/wakerig",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s2311560071",
+      "heat": 60
+    },
+    {
+      "name": "向AI Agent定制小应用",
+      "desc": "向AI Agent描述需求即可生成小应用，并同步到所有设备使用",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Supermux",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s04e79a6ec6",
+      "heat": 60
+    },
+    {
+      "name": "Reflex Workflows 构建 AI 工作流",
+      "desc": "将 AI 工作流嵌入业务软件，帮助企业在自有系统中集成自动化 AI 流程",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "创业者",
+        "产品经理"
+      ],
+      "tools": "Reflex Workflows",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/reflex-5",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s27031910a3",
+      "heat": 60
+    },
+    {
+      "name": "多AI代理统一收件箱",
+      "desc": "将多个AI代理的消息汇总到一个收件箱，统一查看和管理各代理运行状态",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Loopback Inbox",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/loopback-inbox",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s59b846e0dc",
+      "heat": 60
+    },
+    {
+      "name": "Fish Audio 语音转写流",
+      "desc": "面向语音智能体的语音转文字工具，支持早期轮次检测，提升对话响应速度",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Fish Audio Transcribe Stream 2",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s30071cf2bf",
+      "heat": 60
+    },
+    {
+      "name": "Deckbell 内置 AI 代理的问题追踪工具",
+      "desc": "集聊天与编码代理于一体的 issue 追踪器，可在任务中直接调用 AI 协助处理问题",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Deckbell",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/deckbell",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s03a4dd66f6",
+      "heat": 60
+    },
+    {
+      "name": "LLM CLI 命令行调用任意 OpenAI 兼容端点",
+      "desc": "用 llm openai endpoint 一条命令对任意兼容 API 跑提示词，支持推理展示与图片输入",
+      "category": "编程开发",
+      "roles": [
+        "开发者",
+        "咨询/分析"
+      ],
+      "tools": "LLM CLI, uvx, llama-server, Qwen",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sa149230471",
+      "heat": 60
+    },
+    {
+      "name": "Cohere Transcribe 2 实时转写 Web 应用",
+      "desc": "用 Claude 搭建 Web 应用调用 Cohere 语音转写模型，支持上传音频或麦克风实时转写",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "产品经理"
+      ],
+      "tools": "Cohere Transcribe 2, Claude Code, Tailsc",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "s53a5833f1c",
+      "heat": 60
+    },
+    {
+      "name": "Datasette 插件 LLM 模型权限管理",
+      "desc": "在 /-/llm 页面为插件配置默认模型、允许或屏蔽模型，并记录变更历史",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "咨询/分析"
+      ],
+      "tools": "datasette-llm, Datasette, LLM",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "tech_blog_rss",
+      "id": "sf71dc8dfc0",
+      "heat": 60
+    },
+    {
+      "name": "Gemini Agent 智能体使用",
+      "desc": "介绍 Gemini Agent 能做什么、怎么用，帮助用户搭建自动化智能体任务",
+      "category": "自动化工作流",
+      "roles": [
+        "开发者",
+        "通用"
+      ],
+      "tools": "Gemini Agent",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
+      "date": "2026-12-10",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "s2ded36ae99",
+      "heat": 60
+    },
+    {
       "name": "AI代理操作生产环境需人工确认",
       "desc": "为AI代理加人工审批环节，敏感操作需用户手动确认后才执行，防止误操作生产环境",
       "category": "自动化工作流",
@@ -8403,7 +8849,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s46da50d21e",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "SplitNest：AI编程终端工作区",
@@ -8419,7 +8865,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s6b0901435b",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "DroidPath 让 AI 代理操控安卓",
@@ -8436,7 +8882,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdd9d4759be",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "模拟公司环境测试AI代理",
@@ -8454,7 +8900,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sdd936435ff",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "基于Cloudflare Workers的开源Claude托管智能体",
@@ -8471,7 +8917,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3f2e861aef",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "提示缓存降低AI代理成本",
@@ -8488,7 +8934,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s0fc8841d6a",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "AI 代码审查收件箱",
@@ -8505,7 +8951,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3e8e1b0bb9",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "SeniorGate高级工程师能力基准测试",
@@ -8522,7 +8968,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sb1fa9af262",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "用个人 MCP 搭建实体唱片交互书架",
@@ -8539,7 +8985,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sae600a8322",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "NPM 静默安全修复预警",
@@ -8556,7 +9002,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s12d98513b4",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "Mac电池管理显示AI代理耗电",
@@ -8573,7 +9019,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s121a165648",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "离线提示注入扫描工具",
@@ -8590,7 +9036,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3b133cac65",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "Mu 自托管个人工作台",
@@ -8607,7 +9053,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s425d37ab7c",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "AI自传撰写工具Gen1.life",
@@ -8623,7 +9069,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s3f919b49fc",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "Mira 智能体工作台",
@@ -8640,7 +9086,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9ef8bc37e2",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "dl.new 编码代理统一路由",
@@ -8657,7 +9103,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se97d407e51",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "Mac 灵动岛集成 Claude Code",
@@ -8674,7 +9120,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s350e3c6116",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "Human Required：AI编程专注Mac应用",
@@ -8690,7 +9136,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s9ba188cc32",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "PandaProbe 智能体纠错工具",
@@ -8707,7 +9153,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "se75c6e46db",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "LLM 生成 UI 的套路识别与规避",
@@ -8725,7 +9171,7 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "s023bbba3d4",
-      "heat": 60
+      "heat": 59
     },
     {
       "name": "VisualCI 视觉回归测试",
@@ -9028,90 +9474,6 @@
       "_mentions": 1,
       "_kind": "tech_blog_rss",
       "id": "sef78ef1e10",
-      "heat": 59
-    },
-    {
-      "name": "用AI生成等待事项跟进提示词",
-      "desc": "提供一套提示词模板，让AI帮你起草催促或跟进邮件，解决等待回复时不知如何措辞的问题",
-      "category": "办公效率",
-      "roles": [
-        "通用",
-        "运营/营销"
-      ],
-      "tools": "ChatGPT,Claude",
-      "source": "The AI Advantage",
-      "url": "https://www.youtube.com/shorts/j_enzdnZFmw",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "sf5016f4307",
-      "heat": 59
-    },
-    {
-      "name": "用ChatGPT Dots做交易雷达",
-      "desc": "借助ChatGPT Dots追踪市场信号，辅助发现交易机会与决策",
-      "category": "数据分析",
-      "roles": [
-        "咨询/分析",
-        "创业者"
-      ],
-      "tools": "ChatGPT Dots",
-      "source": "The AI Advantage",
-      "url": "https://www.youtube.com/shorts/8p5M9oNLMgo",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "s387fa93e09",
-      "heat": 59
-    },
-    {
-      "name": "ChatGPT Dots 自动追踪目标",
-      "desc": "设定个人目标后，ChatGPT Dots 自动跟进提醒并推动执行，解决目标难坚持问题",
-      "category": "办公效率",
-      "roles": [
-        "通用"
-      ],
-      "tools": "ChatGPT",
-      "source": "The AI Advantage",
-      "url": "https://www.youtube.com/shorts/W4_HCubyEQg",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "s2dd87a2670",
-      "heat": 59
-    },
-    {
-      "name": "用ChatGPT Dots规划日程",
-      "desc": "借助ChatGPT Dots功能整理并安排日程，解决时间管理混乱问题",
-      "category": "办公效率",
-      "roles": [
-        "通用"
-      ],
-      "tools": "ChatGPT",
-      "source": "The AI Advantage",
-      "url": "https://www.youtube.com/shorts/qOgkx9YWOmQ",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "sb90d09de46",
-      "heat": 59
-    },
-    {
-      "name": "HappyWan 单次生成45秒带声对白视频",
-      "desc": "用 HappyWan 一次生成45秒含音效与对白的 AI 视频，替代分段拼接配音流程",
-      "category": "内容创作",
-      "roles": [
-        "运营/营销",
-        "设计师",
-        "创业者"
-      ],
-      "tools": "HappyWan",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=dT2l4b9oJaE",
-      "date": "2026-12-08",
-      "_mentions": 1,
-      "_kind": "youtube",
-      "id": "s2f2cf997bc",
       "heat": 59
     },
     {
@@ -76474,6 +76836,90 @@
       "_kind": "tech_blog_rss",
       "id": "s2277de3fc8",
       "heat": 59
+    },
+    {
+      "name": "用AI生成等待事项跟进提示词",
+      "desc": "提供一套提示词模板，让AI帮你起草催促或跟进邮件，解决等待回复时不知如何措辞的问题",
+      "category": "办公效率",
+      "roles": [
+        "通用",
+        "运营/营销"
+      ],
+      "tools": "ChatGPT,Claude",
+      "source": "The AI Advantage",
+      "url": "https://www.youtube.com/shorts/j_enzdnZFmw",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "sf5016f4307",
+      "heat": 58
+    },
+    {
+      "name": "用ChatGPT Dots做交易雷达",
+      "desc": "借助ChatGPT Dots追踪市场信号，辅助发现交易机会与决策",
+      "category": "数据分析",
+      "roles": [
+        "咨询/分析",
+        "创业者"
+      ],
+      "tools": "ChatGPT Dots",
+      "source": "The AI Advantage",
+      "url": "https://www.youtube.com/shorts/8p5M9oNLMgo",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "s387fa93e09",
+      "heat": 58
+    },
+    {
+      "name": "ChatGPT Dots 自动追踪目标",
+      "desc": "设定个人目标后，ChatGPT Dots 自动跟进提醒并推动执行，解决目标难坚持问题",
+      "category": "办公效率",
+      "roles": [
+        "通用"
+      ],
+      "tools": "ChatGPT",
+      "source": "The AI Advantage",
+      "url": "https://www.youtube.com/shorts/W4_HCubyEQg",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "s2dd87a2670",
+      "heat": 58
+    },
+    {
+      "name": "用ChatGPT Dots规划日程",
+      "desc": "借助ChatGPT Dots功能整理并安排日程，解决时间管理混乱问题",
+      "category": "办公效率",
+      "roles": [
+        "通用"
+      ],
+      "tools": "ChatGPT",
+      "source": "The AI Advantage",
+      "url": "https://www.youtube.com/shorts/qOgkx9YWOmQ",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "sb90d09de46",
+      "heat": 58
+    },
+    {
+      "name": "HappyWan 单次生成45秒带声对白视频",
+      "desc": "用 HappyWan 一次生成45秒含音效与对白的 AI 视频，替代分段拼接配音流程",
+      "category": "内容创作",
+      "roles": [
+        "运营/营销",
+        "设计师",
+        "创业者"
+      ],
+      "tools": "HappyWan",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=dT2l4b9oJaE",
+      "date": "2026-12-08",
+      "_mentions": 1,
+      "_kind": "youtube",
+      "id": "s2f2cf997bc",
+      "heat": 58
     },
     {
       "name": "降低Agent延迟的三种模式",
